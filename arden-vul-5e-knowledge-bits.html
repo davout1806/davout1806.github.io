@@ -11,6 +11,11 @@
         table { border-collapse: collapse; width: 100%; }
         th, td { border: 1px solid #bbb; padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
         th { background: #eee; }
+        th button { font: inherit; font-weight: bold; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+        th button::after { content: " \2195"; color: #999; }
+        th[aria-sort="ascending"] button::after { content: " \25B2"; color: inherit; }
+        th[aria-sort="descending"] button::after { content: " \25BC"; color: inherit; }
+        .revealed { white-space: nowrap; }
         td > :first-child { margin-top: 0; }
         td > :last-child { margin-bottom: 0; }
         .markdown > :first-child { margin-top: 0; }
@@ -21,10 +26,16 @@
 </head>
 <body>
     <h1>Arden Vul 5e: Knowledge Bits</h1>
-    <p class="meta">70 entries, exported 2026-12-05</p>
-            <table>
+    <p class="meta">83 entries, exported 2026-12-16</p>
+            <table id="knowledge-bits">
             <thead>
-                <tr><th>Area</th><th>Source</th><th>Source Description</th><th>Knowledge Bit</th></tr>
+                <tr>
+                    <th aria-sort="ascending"><button type="button" data-column="0" data-first="1">Area</button></th>
+                    <th><button type="button" data-column="1" data-first="1">Source</button></th>
+                    <th>Source Description</th>
+                    <th>Knowledge Bit</th>
+                    <th><button type="button" data-column="4" data-first="-1">Revealed</button></th>
+                </tr>
             </thead>
             <tbody>
                                     <tr>
@@ -32,222 +43,350 @@
                         <td>Basement</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Among the junk is the marble left leg of the colossal statue .</p></div></td>
+                        <td class="revealed" data-sort="0017964164050000000005">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Basement</td>
                         <td>Dead Halfling</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>a parchment note on which is inscribed the following, in Archontean: &#34;Use the little pyramid to access the Howling Caves. Beware of the Darkness!&#34; </p></div></td>
+                        <td class="revealed" data-sort="0017963474040000000001">2026-12-03</td>
                     </tr>
                                     <tr>
                         <td>Basement</td>
                         <td>Mosaic Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>North Wall: depicts a scene in which humans bring offerings of jewels, coins and scrolls to a large ibis-headed figure, whose left arm is pointing to the distance, parallel to the floor. Above and below this scene are mystical runes and symbols.</p><p></p></div></td>
+                        <td class="revealed" data-sort="0017963480650000000019">2026-12-03</td>
                     </tr>
                                     <tr>
                         <td>Basement</td>
                         <td>Mosaic Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>East Wall: depicts a huge white baboon using its fists to smash a smaller crocodile, while humans throw their hands up in fear.</p><p></p></div></td>
+                        <td class="revealed" data-sort="0017963481680000000020">2026-12-03</td>
                     </tr>
                                     <tr>
                         <td>Basement</td>
                         <td>Mosaic Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>West Wall:  depicts another white baboon clubbing a series of hopping, salamander-like, bipedal creatures.</p><p></p></div></td>
+                        <td class="revealed" data-sort="0017963481930000000021">2026-12-03</td>
                     </tr>
                                     <tr>
                         <td>Basement</td>
                         <td>Mosaic Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>South Wall (to the west of the door): depicts a massive set of black doors. Three orange-robed priests stand in front of the doors. One priest is shown touching the door with his hand while a blast of lightning incinerates him. The other two priests stand apart, and point at the (dying) third priest.</p><p></p></div></td>
+                        <td class="revealed" data-sort="0017963481770000000022">2026-12-03</td>
                     </tr>
                                     <tr>
                         <td>Basement</td>
                         <td>Mosaic Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>a large ibis-headed being standing over human corpses prepared for burial, while humans with feathers in their hair pile up grave goods around the ibis-headed figure.</p><p></p></div></td>
+                        <td class="revealed" data-sort="0017963483440000000023">2026-12-03</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Room after stairs w/ statue</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>scoring as if a heavy stone object (such as the statue) had been dragged across the floor.</p></div></td>
+                        <td class="revealed" data-sort="0017911055530000000361">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>A name: Anna the Archer, Dalton, Doffy, Flet, Gil, Hoss, Jilken, Lucrotus, Rache, Roger the Rapier, Teodor, Tom the Mighty</p></div></td>
+                        <td class="revealed" data-sort="0017911569740000000344">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>One of the dog troopers warned us not to seek an audience with his mistress, the powerful sorceress Deino. Why not? </p></div></td>
+                        <td class="revealed" data-sort="0017911569770000000345">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p> Thoth’s knowledge - and his wealth - remains hidden. But I know how to unlock it. Look to the arms! </p></div></td>
+                        <td class="revealed" data-sort="0017911569900000000346">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>&#34;Plumthorn Rules these Halls! Obey Him!&#34; (Written 3’ from the ground.) </p></div></td>
+                        <td class="revealed" data-sort="0017911569980000000347">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>The Darlings are stupid. They left the portcullis open again. I hope they all die horribly. </p></div></td>
+                        <td class="revealed" data-sort="0017911570060000000348">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>The Darlings claim this level! All the treasure is ours! So long, suckers! </p></div></td>
+                        <td class="revealed" data-sort="0017911570160000000349">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>&#34;Halflings rule ok!&#34; (Written at halfling height) </p></div></td>
+                        <td class="revealed" data-sort="0017911570670000000350">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p> We shall return. The secrets of the Paleologue will not remain hidden. Look to Gog for directions. </p></div></td>
+                        <td class="revealed" data-sort="0017911571000000000351">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>KK is watching us all the time! Don’t trust the talking puppets! </p></div></td>
+                        <td class="revealed" data-sort="0017911571300000000352">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Stairs under pyramid</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>Map B1ME: <a href="http://localhost/img/ArdenVul/B1ME.png" target="_blank" rel="noopener noreferrer">http://localhost/img/ArdenVul/B1ME.png</a></p></div></td>
+                        <td class="revealed" data-sort="0017911573820000000353">2026-10-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Halls of Thoth</td>
+                        <td>Statue of Thoth</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><ul><li>massive statue of Thoth.<ul><li>Statue of the ibis-headed god is 15’ tall and faces north.</li><li>perfectly proportioned and lifelike human body</li><li>stands on a granite pedestal (3’ tall)</li><li>carved of black onyx.</li><li>Thoth’s right foot is advancing slightly.</li><li>arms hang at his side</li><li>Thoth’s ibis head is made of white marble.</li><li>His eyes are empty sockets.</li><li>At the foot of the statue is a large stone chest that is part of the pedestal.</li></ul></li></ul></div></td>
+                        <td class="revealed" data-sort="0017911063780000000362">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Long Stair</td>
                         <td>Secret Entrance</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>In this cave you discovered a secret entrance to the dungeon.</p><p></p></div></td>
+                        <td class="revealed" data-sort="0017964070270000000024">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Long Stair</td>
                         <td>Secret Entrance</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>From the outside of this cave you saw a white baboon climbing around another cave about 70&#039; above and 250&#039; to the West from you.</p></div></td>
+                        <td class="revealed" data-sort="0017964161950000000035">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Bridge Near Ankle Statue</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Next to the eastern side of the bridge is the what remanins of a colossal statue. All that is left of the statue is the pediment and two enormous marble feet and ankles.</p></div></td>
+                        <td class="revealed" data-sort="0017964739010000000143">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Eastgate, North Tower</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Has a narrow crack (2’ wide and 5’ tall) that leads to a natural tunnel that descends. DEADLY. </p></div></td>
+                        <td class="revealed" data-sort="0017964161570000000033">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Eastgate, North Tower</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Seven bedrolls and a locked, wooden chest.</p></div></td>
+                        <td class="revealed" data-sort="0017964161780000000034">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Headless Colossus</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><ul><li>seated, robed figure </li><li>missing<ul><li>head </li><li>hands </li></ul></li></ul></div></td>
+                        <td class="revealed" data-sort="0017964775890000000145">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Northgate</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Asked Boris about any group that&#039;s been plaguing you guys and bothering you, there may be a reward for eliminating? &#34;Your best bet would be talking. To Kettle-Belly&#34;</p></div></td>
+                        <td class="revealed" data-sort="0017964160770000000027">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Northgate</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Asked Boris about seeing anything unusual lately. &#34;Undead, dragon, beastmen, wyverns, priests (number varies between vary between 4 and 12)&#34;</p></div></td>
+                        <td class="revealed" data-sort="0017964160970000000029">2026-12-04</td>
+                    </tr>
+                                    <tr>
+                        <td>Ruined City</td>
+                        <td>Players&#039; Room at Sign of the Broken Head</td>
+                        <td><div class="markdown"></div></td>
+                        <td><div class="markdown"><p>Players&#039; map of Halls of Thoth <a href="http://localhost/img/ArdenVul/Players-Halls_of_Thoth.jpg" target="_blank" rel="noopener noreferrer">http://localhost/img/ArdenVul/Players-Halls_of_Thoth.jpg</a></p></div></td>
+                        <td class="revealed" data-sort="0017963076610000000363">2026-12-03</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Plaza with Stairs Down</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Within building is a hidden staircase. </p></div></td>
+                        <td class="revealed" data-sort="0017964161360000000031">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Plaza with Stairs Down</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>A narrow chimney (1’x1’) pokes out the rubble. </p></div></td>
+                        <td class="revealed" data-sort="0017964161460000000032">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Pyramid of Thoth</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>The 120 steps rise at a 22.5-degree angle and are worn in the center from traffic (particularly on the eastern side). Several of the steps are cracked, but as the marble slabs rest on granite, there is little chance of danger from the decrepitude. An image has been carved into the exact center of each riser. Four images alternate, such that there are thirty exemplars of each image. The images are these:</p><ul><li>Ibis-headed Thoth pointing both arms at a robed human descending a staircase.<ul><li></li></ul></li><li>Ibis-headed Thoth pointing his left arm at a bowing human, who is presenting the god with a plate of scrolls and coins.<ul><li></li></ul></li><li>Ibis-headed Thoth spewing forth a long scroll inscribed with (abstract) writing into the hands of grateful humans.<ul><li></li></ul></li><li>A baboon squatting with an open book on its thighs, holding a pen in its paw, and gazing at a group of humans; a feather appears between the baboon and the people.<ul><li></li></ul></li></ul></div></td>
+                        <td class="revealed" data-sort="0017964862480000000147">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Round Tower Snakes</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>A clay tablet with the following in Elvish: “the howlers fear the light. Restore the well.”</p></div></td>
+                        <td class="revealed" data-sort="0017964867160000000148">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Round Tower With Parchment</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>A scrap of parchment in Archontean reading “Gog knows. Trust him.”</p></div></td>
+                        <td class="revealed" data-sort="0017964945470000000149">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Square Tower with femur bone</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Polished femur bone with inscription: &#34;Upon application of the hot iron Sicandros the barbarian revealed the location of the tomb of Muirasso the archon … beside the bridge leading to the lower levels.&#34;</p></div></td>
+                        <td class="revealed" data-sort="0017964953900000000150">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Square Tower with Parchment: MWYL</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>A scrap of faded papyrus with an image of bubbling vats; over them is written Mithric: ‘evil’ and ‘Deino is a witch’.</p></div></td>
+                        <td class="revealed" data-sort="0017964162210000000037">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Star Obelisk</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Above the first 8’ the obelisk is decorated with carvings of shooting stars and clusters of constellations. </p></div></td>
+                        <td class="revealed" data-sort="0017964133610000000025">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Star Obelisk</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Inscription: in Mithric: “The Beacon shall be revealed to those who bring midday life to the Sun, the Moon and the Stars.”</p></div></td>
+                        <td class="revealed" data-sort="0017964162080000000036">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Sun Obelisk</td>
                         <td><div class="markdown"></div></td>
-                        <td><div class="markdown"><p>Above the first 8’ the images turn to a single theme: the sun.</p></div></td>
+                        <td><div class="markdown"><p>Above the first 8’ the images turn to a single theme: the sun</p></div></td>
+                        <td class="revealed" data-sort="0017964160900000000028">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Sun Obelisk</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Inscription: in Mithric: “The Beacon shall be revealed to those who bring midday life to the Sun, the Moon and the Stars.”</p></div></td>
+                        <td class="revealed" data-sort="0017964162080000000036">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Tower of the Wyrm</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>huge adult green dragon that inhabits the tower</p></div></td>
+                        <td class="revealed" data-sort="0017964772670000000144">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Tower rock throwers</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Assaulted by humanoids with white furry arms via rocks</p></div></td>
+                        <td class="revealed" data-sort="0017964161160000000030">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td>Ruined City</td>
                         <td>Westgate Southwest Tower</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Found secret trap door. Which leads down [<strong>Area deadly for level 2 PCs</strong>]</p></div></td>
+                        <td class="revealed" data-sort="0017964779990000000146">2026-12-05</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Preparation Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: Aethelwulf</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000157">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Preparation Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti in language you don&#039;t recognize.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000158">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Preparation Room</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: &#34;Plumthorn Rules these Halls! Obey Him!&#34; Written 4’ from the ground. </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000159">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Upper Landing</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: A faint and primitive sketch of a biped with huge thighs and an amphibian head. </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000151">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Upper Landing</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: Roger the Rapier</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000152">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Upper Landing</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: Hugo – I’ve found the Obsidian Gates. Gog helped me. </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000153">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Upper Landing</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: The goblins hate the beastmen more than we do. (</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000154">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td>Under Pyramid</td>
                         <td>Upper Landing</td>
                         <td><div class="markdown"></div></td>
                         <td><div class="markdown"><p>Graffiti: Watch your back near the Well of Light, Niko. Those damned monkeys got Freb. </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000155">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -256,6 +395,7 @@
 </div></td>
                         <td><div class="markdown"><p>Lord Burdock used to be an adventurer,  and he’s interested in mounting an expedition into the Halls.  He’ll split any proceeds 50-50.  Apply at Castle Burdock at the entrance of the valley.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000060">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -264,6 +404,7 @@
 </div></td>
                         <td><div class="markdown"><p>Lady Alexia, who runs Gosterwick, is competing with her brother, Lord Burdock, to locate four valuable items that used to be held by the archons of Arden Vul. The items include the bone ring of Jagri-Naz and the iron circlet of Ghanor.  Lord Burdock has a map leading to both items, but requires that adventurers take his bailiff along with them.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000061">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -272,6 +413,7 @@
 </div></td>
                         <td><div class="markdown"><p>The ibis-priests from the old days had an incredible library of rare books  on the fourth level down from the surface.  The library is still filled with books, including ritual manuals, spell books, and obscure histories.  The problem is that it is defended by the spectral form of the last librarian, who won&#039;t let any items be removed from the shelves.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000058">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -280,6 +422,7 @@
 </div></td>
                         <td><div class="markdown"><p>High priests of Set each possessed a named magical ring  with a unique personality.  Those rings imparted great powers, but tended to possess their wearers.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000059">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -287,6 +430,7 @@
                         <td><div class="markdown"><p>bartender at the The Bailiff's Truncheon</p>
 </div></td>
                         <td><div class="markdown"><p>The Ebon Spear, a powerful artifact, can be found in the Arden Vul.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000044">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -295,6 +439,7 @@
 </div></td>
                         <td><div class="markdown"><p>After the high priest of Thoth was killed by a demon while attempting to use magic to open the Obsidian Gates,  the archon prohibited all citizens from attempting to open the Gates.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000056">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -302,6 +447,7 @@
                         <td><div class="markdown"><p>bartender in the main common room at The Yellow Cloak Inn</p>
 </div></td>
                         <td><div class="markdown"><p>The long staircase through the Pyramid of Thoth that leads to the first dungeon level is worn with age and covered with layers of graffiti; some of that graffiti is really useful!</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000040">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -309,6 +455,7 @@
                         <td><div class="markdown"><p>bartender in the main common room at The Yellow Cloak Inn</p>
 </div></td>
                         <td><div class="markdown"><p>Bring lots of rope, since there’s a massive chasm that extends throughout multiple levels.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000041">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -316,6 +463,7 @@
                         <td><div class="markdown"><p>bartender in the main common room at The Yellow Cloak Inn</p>
 </div></td>
                         <td><div class="markdown"><p>Last week an adventurer collapsed in the street just in front of me. She was charred and badly wounded. She said she had just escaped from the Halls. Her last words? “Beware the Pyramid! The Eyes! The Eyes! They were everywhere ... and then, fire, lightning and swirling lights”</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000042">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -323,6 +471,7 @@
                         <td><div class="markdown"><p>bartender of the ground floor common room at the Muddy Puddle</p>
 </div></td>
                         <td><div class="markdown"><p>A psychotic halfling thug named Plummie, Plumit, or Plum-something has taken over the top level, just under the pyramid. He won&#039;t let anyone pass unless they buy an &#039;exploration license&#039;.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000051">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -330,6 +479,7 @@
                         <td><div class="markdown"><p>bartender of the ground floor common room at the Muddy Puddle</p>
 </div></td>
                         <td><div class="markdown"><p>We visited the Forum of Set and saw the sites. You know, the big statue of Set and the pitiful slaves at his feet, the marketplace, and so forth. We paid up to attend the First Mystery. Huh, pretty lame! No, I won&#039;t tell you what it is ... it&#039;s a mystery! But the Second Mystery ... that was impressive! I heard there&#039;s supposed to be a Third Mystery, but when we asked the Deacon about it he told us to shut up or we&#039;d be sold as slaves.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000052">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -338,6 +488,7 @@
 </div></td>
                         <td><div class="markdown"><p>Some dodgy types came through recently with some trade goods. I overheard ‘em talking about “the Forum, within the cliff, where I can trade this food for loot! I may even come away with some slaves!”  This Forum is strictly for evil-types.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000053">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -345,6 +496,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>A tribe of trolls lives in the Great Chasm. They ride on top of tamed giant spiders so they can scamper up and down the chasm walls. Avoid it, mate! It&#039;s death to try the chasm.</p></div></td>
+                        <td class="revealed" data-sort="0017964336340000000135">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -352,6 +504,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>Strange dragonflies flit about the underground areas. Their eyes appear to be formed of gems. Some of them can actually speak!</p></div></td>
+                        <td class="revealed" data-sort="0017964336490000000136">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -359,6 +512,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>At the foot of the chasm is a huge cistern the size of a lake. The cistern is 100&#039; deep and covers the area of a small town.</p></div></td>
+                        <td class="revealed" data-sort="0017964336580000000137">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -366,6 +520,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>A patrol of those animal-soldiers told us about a series of elevators operated by intelligent trolls. The elevators can take you from the upper levels to the lower levels, easy as pie.</p></div></td>
+                        <td class="revealed" data-sort="0017964336700000000138">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -373,6 +528,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>We knew some folks who climbed down a well from the surface into the secret halls of Thoth. All but one never came back, and the one that did was blind and mad! He kept babbling about the dark and the hooting ... the hooting ....</p></div></td>
+                        <td class="revealed" data-sort="0017964336810000000139">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -380,6 +536,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>The Set cult favored blood-red armor in an archaic style, with breastplate, greaves, and helmet.</p></div></td>
+                        <td class="revealed" data-sort="0017964336920000000140">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -387,6 +544,7 @@
                         <td><div class="markdown"><p>Owner of The Sign of the Broken Head</p>
 </div></td>
                         <td><div class="markdown"><p>The temple of Set only arrived in Arden Vul after the ibis priests had been there for many years, and consequently were always playing catch-up to their rivals. Their holy sites, for instance, could only be accessed from the cliff face, and not from the city proper.</p></div></td>
+                        <td class="revealed" data-sort="0017964336950000000141">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -395,6 +553,7 @@
 </div></td>
                         <td><div class="markdown"><p>The Thoth cult developed at least three major temples beneath the city of Arden Vul.  One of these was located at the foot of an enormous underground chasm,  and was accessible only by teleportation or flight.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017964336990000000142">2026-12-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -402,6 +561,7 @@
                         <td><div class="markdown"><p>bartender of the Old Well Tavern</p>
 </div></td>
                         <td><div class="markdown"><p>Some dodgy-looking tinkers and tradesmen said: “If you want to go to the the Forum, shine two lanterns from the left side of the river at night-time. Then look for the basket on the cliff face”.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000049">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -409,6 +569,7 @@
                         <td><div class="markdown"><p>bartender of the Old Well Tavern</p>
 </div></td>
                         <td><div class="markdown"><p>The halfling thug, Plumthorn, has perfected a recipe for a dangerous narcotic that he distributes in the form of &#039;mushroom ale&#039;. Anyone who drinks that stuff (under the label &#039;Hack&#039;s Special&#039;) becomes susceptible to suggestion by any and all comers.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000050">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -417,6 +578,7 @@
 </div></td>
                         <td><div class="markdown"><p>We were drinking some of that mushroom ale in the Forum of Set when we overheard some of the red guardsmen whispering about some escaped slaves causing problems to the north.  When we offered help, they turned officious and claimed there was no such thing - nobody escaped the Guild of Service.  [The rumor refers to the escaped slaves at 4-100]  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000054">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -425,6 +587,7 @@
 </div></td>
                         <td><div class="markdown"><p>The old Pyramid of Thoth is the most accessible - and safest - means of entering the Halls of Arden Vul.
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000039">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -432,6 +595,7 @@
                         <td><div class="markdown"><p>Proprietor of the Inns &amp; Outs Tavern and Rest</p>
 </div></td>
                         <td><div class="markdown"><p>We struck a deal to help the gobbos eliminate the walking beasts, but it proved too difficult, mostly because those dog-men have built some sophisticated fortifications and are pretty good with missiles.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000048">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -440,6 +604,7 @@
 </div></td>
                         <td><div class="markdown"><p>Everyone heads to Arden Vul to try to plunder the subterranean vaults. But consider this - how much loot is just lying around in the ruins of the city? Why even go underground? We spent a couple of days at that fortified roadhouse run by that bloke, Kronos, and saw no threats in the city ruins. Nothing!  Sure the dragon flies around a lot, but if you&#039;re quick and silent, you ought to be able to slip into the Carrion Tower or the ruined palace of the archons, and make your killing easy enough - right? But no, our leader wanted to go underground. See what it got me? [shows stump where his right hand used to be]  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000055">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -447,6 +612,7 @@
                         <td><div class="markdown"><p>chief bartender of the upstairs common room at the Muddy Puddle</p>
 </div></td>
                         <td><div class="markdown"><p>The brewer of the new poison “Mortality” is the notorious halfling criminal, Plumthorn.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000062">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -454,6 +620,7 @@
                         <td><div class="markdown"><p>Bartender at the Inns &amp; Outs Tavern and Rest</p>
 </div></td>
                         <td><div class="markdown"><p>Watch out for lingering magical effects! They&#039;re all over the place. For example, a lot of the doors are false. When you open one, you’ll see a mirror that turns you to stone.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000045">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -461,6 +628,7 @@
                         <td><div class="markdown"><p>Bartender at the Inns &amp; Outs Tavern and Rest</p>
 </div></td>
                         <td><div class="markdown"><p>There&#039;s a staircase hidden behind a painted image of a baboon; it leads down to what&#039;s called &#039;the scene of the crime&#039;</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000046">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -468,6 +636,7 @@
                         <td><div class="markdown"><p>Bartender at the Inns &amp; Outs Tavern and Rest</p>
 </div></td>
                         <td><div class="markdown"><p>Bands of lizardmen lay fiendish traps along the Swift River and take unwary captives back to their lair to be eaten.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000047">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -475,6 +644,7 @@
                         <td><div class="markdown"><p>owner and innkeeper of The Stunned Acolyte Inn</p>
 </div></td>
                         <td><div class="markdown"><p>The Green Lady who runs the town of Gosterwick is hiring adventurers to locate some important treasure inside Arden Vul. She’ll outfit you with equipment and let you keep everything except the sword of Marius the Conqueror.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000057">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -483,6 +653,7 @@
 </div></td>
                         <td><div class="markdown"><p>The ancient Set cult was centered around three rituals, or mysteries.  In the third mystery, each celebrant had to defeat a giant serpent using only a ritual dagger.  
 </p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000063">2026-10-04</td>
                     </tr>
                                     <tr>
                         <td></td>
@@ -490,8 +661,44 @@
                         <td><div class="markdown"><p>Guard at the Inns &amp; Outs Tavern and Rest</p>
 </div></td>
                         <td><div class="markdown"><p>The Great Chasm is an important route to the lower levels. Or so my sources said.</p></div></td>
+                        <td class="revealed" data-sort="0017911560610000000043">2026-10-04</td>
                     </tr>
                             </tbody>
         </table>
+        <script>
+            // A header click sorts by that column, again to reverse. Blank cells (an NPC's area)
+            // always go last; ties keep the page's own order.
+            (function () {
+                var table = document.getElementById('knowledge-bits');
+                var body = table.tBodies[0];
+                var rows = Array.prototype.slice.call(body.rows);
+                var buttons = Array.prototype.slice.call(table.tHead.querySelectorAll('button'));
+                var collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+                rows.forEach(function (row, i) { row.dataset.order = i; });
+
+                function key(row, column) {
+                    var cell = row.cells[column];
+                    return cell.hasAttribute('data-sort') ? cell.getAttribute('data-sort') : cell.textContent.trim();
+                }
+
+                buttons.forEach(function (button) {
+                    button.addEventListener('click', function () {
+                        var column = Number(button.dataset.column);
+                        var current = button.parentNode.getAttribute('aria-sort');
+                        var direction = current === 'ascending' ? -1 : current === 'descending' ? 1 : Number(button.dataset.first);
+                        rows.sort(function (a, b) {
+                            var x = key(a, column), y = key(b, column);
+                            if ((x === '') !== (y === '')) {
+                                return x === '' ? 1 : -1;
+                            }
+                            return collator.compare(x, y) * direction || a.dataset.order - b.dataset.order;
+                        });
+                        rows.forEach(function (row) { body.appendChild(row); });
+                        buttons.forEach(function (other) { other.parentNode.removeAttribute('aria-sort'); });
+                        button.parentNode.setAttribute('aria-sort', direction === 1 ? 'ascending' : 'descending');
+                    });
+                });
+            })();
+        </script>
     </body>
 </html>
